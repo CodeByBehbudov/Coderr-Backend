@@ -10,7 +10,7 @@ env/
 
 # Environment variables
 .env
-!.env.example
+
 
 # Django
 db.sqlite3
