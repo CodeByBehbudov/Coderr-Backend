@@ -30,7 +30,6 @@ The project was developed with Django and Django REST Framework.
 - Token Authentication
 - Pillow
 - django-filter
-- python-dotenv
 - Coverage.py
 
 ## Installation
@@ -60,23 +59,13 @@ Activate it on Windows:
 python -m pip install -r requirements.txt
 ```
 
-### 4. Configure environment variables
-
-Copy `.env.example` and create a local `.env` file.
-
-```bash
-copy .env.example .env
-```
-
-Adjust the values in `.env` if necessary.
-
-### 5. Apply migrations
+### 4. Apply migrations
 
 ```bash
 python manage.py migrate
 ```
 
-### 6. Start the development server
+### 5. Start the development server
 
 ```bash
 python manage.py runserver
@@ -221,7 +210,6 @@ Coderr-Backend/
 ├── reviews_app/
 ├── manage.py
 ├── requirements.txt
-├── .env.example
 └── README.md
 ```
 
